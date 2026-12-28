@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.FOREGROUND_SERVICE"/><uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+<uses-permission android:name="android.permission.CAMERA"/><uses-feature android:name="android.hardware.camera" android:required="false"/>
+<application android:allowBackup="false" android:label="@string/pocketlink_app_name" android:icon="@mipmap/ic_pocketlink" android:roundIcon="@mipmap/ic_pocketlink" android:theme="@style/AppStart">
+<activity android:name="com.pocketaudiorelay.receiver.Main" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+<activity android:name="com.pocketaudiorelay.receiver.Scan" android:exported="false" />
+<activity android:name="com.pocketaudiorelay.receiver.SmartShare" android:exported="false" android:configChanges="keyboardHidden|orientation|screenSize" />
+<service android:name="com.pocketaudiorelay.receiver.Relay" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+</application></manifest>
